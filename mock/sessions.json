@@ -1,0 +1,437 @@
+{
+  "sessions": {
+    "765d3cf0-62c5-476f-bf13-0b0831055cb0": {
+      "title": "Chat 1",
+      "messages": [
+        {
+          "role": "user",
+          "content": "helloooo"
+        },
+        {
+          "role": "assistant",
+          "content": {
+            "description": "Mock response for: \"helloooo\"",
+            "table": {
+              "columns": [
+                "ID",
+                "Name",
+                "Value",
+                "Category"
+              ],
+              "rows": [
+                {
+                  "id": 1,
+                  "name": "Item 1",
+                  "value": 431,
+                  "category": "B"
+                },
+                {
+                  "id": 2,
+                  "name": "Item 2",
+                  "value": 88,
+                  "category": "B"
+                },
+                {
+                  "id": 3,
+                  "name": "Item 3",
+                  "value": 601,
+                  "category": "B"
+                },
+                {
+                  "id": 4,
+                  "name": "Item 4",
+                  "value": 227,
+                  "category": "C"
+                },
+                {
+                  "id": 5,
+                  "name": "Item 5",
+                  "value": 247,
+                  "category": "B"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "user",
+          "content": "kjfyd"
+        },
+        {
+          "role": "assistant",
+          "content": {
+            "description": "Mock response for: \"kjfyd\"",
+            "table": {
+              "columns": [
+                "ID",
+                "Name",
+                "Value",
+                "Category"
+              ],
+              "rows": [
+                {
+                  "id": 1,
+                  "name": "Item 1",
+                  "value": 121,
+                  "category": "B"
+                },
+                {
+                  "id": 2,
+                  "name": "Item 2",
+                  "value": 750,
+                  "category": "A"
+                },
+                {
+                  "id": 3,
+                  "name": "Item 3",
+                  "value": 813,
+                  "category": "C"
+                },
+                {
+                  "id": 4,
+                  "name": "Item 4",
+                  "value": 651,
+                  "category": "A"
+                },
+                {
+                  "id": 5,
+                  "name": "Item 5",
+                  "value": 965,
+                  "category": "A"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "user",
+          "content": "vdhtr"
+        },
+        {
+          "role": "assistant",
+          "content": {
+            "description": "Mock response for: \"vdhtr\"",
+            "table": {
+              "columns": [
+                "ID",
+                "Name",
+                "Value",
+                "Category"
+              ],
+              "rows": [
+                {
+                  "id": 1,
+                  "name": "Item 1",
+                  "value": 528,
+                  "category": "B"
+                },
+                {
+                  "id": 2,
+                  "name": "Item 2",
+                  "value": 440,
+                  "category": "B"
+                },
+                {
+                  "id": 3,
+                  "name": "Item 3",
+                  "value": 21,
+                  "category": "B"
+                },
+                {
+                  "id": 4,
+                  "name": "Item 4",
+                  "value": 71,
+                  "category": "A"
+                },
+                {
+                  "id": 5,
+                  "name": "Item 5",
+                  "value": 410,
+                  "category": "C"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "6bd9f6a8-3ac8-4b9f-b8ae-d7e28286862b": {
+      "title": "Chat 2",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hey good eveninbg"
+        },
+        {
+          "role": "assistant",
+          "content": {
+            "description": "Mock response for: \"hey good eveninbg\"",
+            "table": {
+              "columns": [
+                "ID",
+                "Name",
+                "Value",
+                "Category"
+              ],
+              "rows": [
+                {
+                  "id": 1,
+                  "name": "Item 1",
+                  "value": 754,
+                  "category": "B"
+                },
+                {
+                  "id": 2,
+                  "name": "Item 2",
+                  "value": 545,
+                  "category": "B"
+                },
+                {
+                  "id": 3,
+                  "name": "Item 3",
+                  "value": 934,
+                  "category": "A"
+                },
+                {
+                  "id": 4,
+                  "name": "Item 4",
+                  "value": 210,
+                  "category": "C"
+                },
+                {
+                  "id": 5,
+                  "name": "Item 5",
+                  "value": 998,
+                  "category": "B"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "user",
+          "content": "How can u help me"
+        },
+        {
+          "role": "assistant",
+          "content": {
+            "description": "Mock response for: \"How can u help me\"",
+            "table": {
+              "columns": [
+                "ID",
+                "Name",
+                "Value",
+                "Category"
+              ],
+              "rows": [
+                {
+                  "id": 1,
+                  "name": "Item 1",
+                  "value": 247,
+                  "category": "B"
+                },
+                {
+                  "id": 2,
+                  "name": "Item 2",
+                  "value": 371,
+                  "category": "C"
+                },
+                {
+                  "id": 3,
+                  "name": "Item 3",
+                  "value": 228,
+                  "category": "B"
+                },
+                {
+                  "id": 4,
+                  "name": "Item 4",
+                  "value": 127,
+                  "category": "A"
+                },
+                {
+                  "id": 5,
+                  "name": "Item 5",
+                  "value": 637,
+                  "category": "B"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "08672cb1-89dd-47d9-8c34-414fa9f25d1d": {
+      "title": "Chat 3",
+      "messages": [
+        {
+          "role": "user",
+          "content": "How are you"
+        },
+        {
+          "role": "assistant",
+          "content": {
+            "description": "Mock response for: \"How are you\"",
+            "table": {
+              "columns": [
+                "ID",
+                "Name",
+                "Value",
+                "Category"
+              ],
+              "rows": [
+                {
+                  "id": 1,
+                  "name": "Item 1",
+                  "value": 947,
+                  "category": "A"
+                },
+                {
+                  "id": 2,
+                  "name": "Item 2",
+                  "value": 433,
+                  "category": "C"
+                },
+                {
+                  "id": 3,
+                  "name": "Item 3",
+                  "value": 148,
+                  "category": "C"
+                },
+                {
+                  "id": 4,
+                  "name": "Item 4",
+                  "value": 462,
+                  "category": "B"
+                },
+                {
+                  "id": 5,
+                  "name": "Item 5",
+                  "value": 54,
+                  "category": "B"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "b8474250-ed49-4151-acd2-4911d9861df3": {
+      "title": "Chat 4",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hey good afternoon"
+        },
+        {
+          "role": "assistant",
+          "content": {
+            "description": "Mock response for: \"hey good afternoon\"",
+            "table": {
+              "columns": [
+                "ID",
+                "Name",
+                "Value",
+                "Category"
+              ],
+              "rows": [
+                {
+                  "id": 1,
+                  "name": "Item 1",
+                  "value": 561,
+                  "category": "C"
+                },
+                {
+                  "id": 2,
+                  "name": "Item 2",
+                  "value": 945,
+                  "category": "C"
+                },
+                {
+                  "id": 3,
+                  "name": "Item 3",
+                  "value": 120,
+                  "category": "A"
+                },
+                {
+                  "id": 4,
+                  "name": "Item 4",
+                  "value": 641,
+                  "category": "A"
+                },
+                {
+                  "id": 5,
+                  "name": "Item 5",
+                  "value": 47,
+                  "category": "B"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "bff61775-9e66-4e30-bd93-0e0af9e4ae8f": {
+      "title": "Chat 5",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hello"
+        },
+        {
+          "role": "assistant",
+          "content": {
+            "description": "Mock response for: \"hello\"",
+            "table": {
+              "columns": [
+                "ID",
+                "Name",
+                "Value",
+                "Category"
+              ],
+              "rows": [
+                {
+                  "id": 1,
+                  "name": "Item 1",
+                  "value": 199,
+                  "category": "A"
+                },
+                {
+                  "id": 2,
+                  "name": "Item 2",
+                  "value": 519,
+                  "category": "B"
+                },
+                {
+                  "id": 3,
+                  "name": "Item 3",
+                  "value": 788,
+                  "category": "C"
+                },
+                {
+                  "id": 4,
+                  "name": "Item 4",
+                  "value": 439,
+                  "category": "A"
+                },
+                {
+                  "id": 5,
+                  "name": "Item 5",
+                  "value": 601,
+                  "category": "C"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "3adf24ba-cbc3-4be0-9aab-5beb069d2415": {
+      "title": "Chat 6",
+      "messages": []
+    },
+    "ef991b60-60b8-48f3-96d9-b374158732f2": {
+      "title": "Chat 7",
+      "messages": []
+    }
+  }
+}
